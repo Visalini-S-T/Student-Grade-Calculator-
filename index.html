@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Grade Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Grade Calculator</h1>
+
+        <p class="subtitle">
+            Enter marks for five subjects
+        </p>
+
+        <form id="gradeForm">
+
+            <div class="subject">
+                <label for="mark1">Subject 1</label>
+                <input type="number" id="mark1"
+                       min="0" max="100"
+                       placeholder="Enter marks" required>
+            </div>
+
+            <div class="subject">
+                <label for="mark2">Subject 2</label>
+                <input type="number" id="mark2"
+                       min="0" max="100"
+                       placeholder="Enter marks" required>
+            </div>
+
+            <div class="subject">
+                <label for="mark3">Subject 3</label>
+                <input type="number" id="mark3"
+                       min="0" max="100"
+                       placeholder="Enter marks" required>
+            </div>
+
+            <div class="subject">
+                <label for="mark4">Subject 4</label>
+                <input type="number" id="mark4"
+                       min="0" max="100"
+                       placeholder="Enter marks" required>
+            </div>
+
+            <div class="subject">
+                <label for="mark5">Subject 5</label>
+                <input type="number" id="mark5"
+                       min="0" max="100"
+                       placeholder="Enter marks" required>
+            </div>
+
+            <button type="submit">
+                Calculate Result
+            </button>
+
+            <button type="reset" class="reset">
+                Clear
+            </button>
+
+        </form>
+
+        <div id="result" class="result"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
